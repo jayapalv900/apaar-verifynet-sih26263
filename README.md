@@ -1,7 +1,7 @@
 # APAAR VerifyNet (Axiom) - prototype source
 
 Team: Axiom. Smart India Hackathon 2026, problem statement SIH26263.
-Public demo: https://apaar-verifynet-sih.netlify.app/
+Public demo: https://apaar-verifynet-sih26263.onrender.com/
 
 ## What this is
 A working browser prototype of an admission-record verification workflow. The
